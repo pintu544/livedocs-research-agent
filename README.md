@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/pintu544/livedocs-research-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/pintu544/livedocs-research-agent/actions/workflows/ci.yml)
 
-**SerpApi India Hackathon 2026 · AI Agents track · Solo entry by Pintu Kumar**
+**SerpApi India Hackathon 2026 · AI Agents track · Solo entry by the maintainer**
 
 An AI research assistant that compares libraries and tools using **live** documentation,
 release announcements, and community signals — every decision backed by an inspectable

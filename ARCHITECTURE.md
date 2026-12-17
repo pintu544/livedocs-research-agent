@@ -1,6 +1,6 @@
 # LiveDocs Research Agent — Architecture
 
-SerpApi India Hackathon 2026 · Track: AI Agents · Solo entry by Pintu Kumar
+SerpApi India Hackathon 2026 · Track: AI Agents · Solo entry by the maintainer
 Deadline: October 10, 2026, 11:59 PM IST
 
 ## What it is
